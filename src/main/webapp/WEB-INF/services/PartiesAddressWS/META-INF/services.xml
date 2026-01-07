@@ -1,0 +1,41 @@
+<serviceGroup>
+    <service name="PartiesAddressWS">
+        <parameter name="ServiceClass" locked="false">com.hkhs.hmms.partyAddress.PartiesAddressWS</parameter>
+        
+        <messageReceivers>
+            <messageReceiver mep="http://www.w3.org/2004/08/wsdl/in-out" 
+                             class="org.apache.axis2.rpc.receivers.RPCMessageReceiver" />
+            <messageReceiver mep="http://www.w3.org/2004/08/wsdl/in-only" 
+                             class="org.apache.axis2.rpc.receivers.RPCInOnlyMessageReceiver" />
+        </messageReceivers>
+        
+        <operation name="getACL">
+            <messageReceiver class="org.apache.axis2.rpc.receivers.RPCMessageReceiver"/>
+        </operation>
+
+        <operation name="getAddressElements">
+            <messageReceiver class="org.apache.axis2.rpc.receivers.RPCMessageReceiver"/>
+        </operation>
+
+        <operation name="createAddress">
+            <messageReceiver class="org.apache.axis2.rpc.receivers.RPCMessageReceiver"/>
+        </operation>
+
+        <operation name="updateExistAddress">
+            <messageReceiver class="org.apache.axis2.rpc.receivers.RPCMessageReceiver"/>
+        </operation>
+
+        <operation name="getExistingAddress">
+            <messageReceiver class="org.apache.axis2.rpc.receivers.RPCMessageReceiver"/>
+        </operation>
+
+        <operation name="version">
+            <messageReceiver class="org.apache.axis2.rpc.receivers.RPCMessageReceiver"/>
+        </operation>
+
+        <operation name="helloWorld">
+            <messageReceiver class="org.apache.axis2.rpc.receivers.RPCMessageReceiver"/>
+        </operation>
+        
+    </service>
+</serviceGroup>

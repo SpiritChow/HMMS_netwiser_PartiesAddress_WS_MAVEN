@@ -1,0 +1,12 @@
+<jboss-deployment-structure>
+    <deployment>
+        <exclusions>
+            <module name="javax.api"/> 
+            <module name="javax.validation.api" />
+            <module name="org.hibernate.validator" />
+            <module name="java.sql" />
+        </exclusions>
+        <dependencies>
+            </dependencies>
+    </deployment>
+</jboss-deployment-structure>

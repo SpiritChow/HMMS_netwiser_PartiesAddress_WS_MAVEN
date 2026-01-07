@@ -81,10 +81,10 @@ public class Configuration
             inputFile.close();
             //----------------
         } catch (FileNotFoundException ex) {    
-            System.out.println("��ȡ�����ļ�--->ʧ�ܣ�- ԭ���ļ�·����������ļ�������");    
+            System.out.println("Cannot find properties file: " + filePath);    
             ex.printStackTrace();    
         } catch (IOException ex) {    
-            System.out.println("װ���ļ�--->ʧ��!");    
+            System.out.println("Failed to read properties file: " + filePath);    
             ex.printStackTrace();     
         }    
     }//end ReadConfigInfo()    

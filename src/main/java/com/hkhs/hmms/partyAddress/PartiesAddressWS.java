@@ -25,7 +25,7 @@ public class PartiesAddressWS {
 	}
 
 	public String version() {
-		return "Version 1.0.1 Build Date: 2025-02-21";
+		return "Version 1.0.2 Build Date: 2026-01-07";
 	}
 	
 		
